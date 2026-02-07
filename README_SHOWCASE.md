@@ -1,17 +1,15 @@
 # Endocentric Dream App (Public Showcase)
 
-This branch is a structure-only preview for presentation and CV purposes.
+This is a minimal public showcase for presentation purposes.
+
+## App Description
+Endocentric Dream App is presented here as a concept-level mobile/web experience focused on dream-related journaling and structured user flows.
 
 ## Included
-- High-level project structure
-- Non-clinical boundary statement
-- Conceptual scope summary
+- Short app description
+- Basic folder structure only
 
 ## Excluded
-- Application source files
-- Internal assets and data
-- Build/deployment configuration details
-- Any sensitive or private materials
-
-## Boundary
-Public showcase only. No implementation content is published in this branch.
+- Source code
+- Internal assets/data
+- Build and deployment details

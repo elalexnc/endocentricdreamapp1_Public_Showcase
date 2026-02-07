@@ -2,7 +2,6 @@
 
 ```text
 .
-./.github
 ./app
 ./assets
 ./content-management
